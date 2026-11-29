@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+## [3.0.4] - 2026-11-29
+
+### Changed
+- chore(maven)(deps): bump the maven-dependencies group across 1 directory with 13 updates (#193)
+
+
 ## [3.0.3] - 2026-11-21
 
 ### Changed
